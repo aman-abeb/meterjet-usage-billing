@@ -1,0 +1,21 @@
+{
+  "currency": "USD",
+  "rules": [
+    {
+      "meter": "api_calls",
+      "window_seconds": 3600,
+      "tiers": [
+        { "up_to": 1000, "unit_price": "0.010" },
+        { "up_to": 10000, "unit_price": "0.005" },
+        { "up_to": null, "unit_price": "0.001" }
+      ]
+    },
+    {
+      "meter": "storage_gb",
+      "tiers": [
+        { "up_to": 100, "unit_price": "0.10" },
+        { "up_to": null, "unit_price": "0.05" }
+      ]
+    }
+  ]
+}

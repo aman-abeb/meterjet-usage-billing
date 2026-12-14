@@ -1,0 +1,9 @@
+{"id": "api-001", "meter": "api_calls", "timestamp": "2024-01-01T10:59:59Z", "quantity": 25}
+{"id": "api-002", "meter": "api_calls", "timestamp": "2024-01-01T11:00:00Z", "quantity": 50}
+{"id": "api-003", "meter": "api_calls", "timestamp": "2024-01-01T11:00:01Z", "quantity": 100}
+{"id": "api-004", "meter": "api_calls", "timestamp": "2024-01-01T11:30:00Z", "quantity": 400}
+{"id": "api-005", "meter": "api_calls", "timestamp": "2024-01-01T11:45:00Z", "quantity": 600}
+{"id": "api-005", "meter": "api_calls", "timestamp": "2024-01-01T11:45:00Z", "quantity": 99999}
+{"id": "api-006", "meter": "api_calls", "timestamp": "2024-01-01T12:00:00Z", "quantity": 600}
+{"id": "sto-001", "meter": "storage_gb", "timestamp": "2024-01-01T09:00:00Z", "quantity": 120}
+{"id": "sto-002", "meter": "storage_gb", "timestamp": "2024-01-01T10:00:00Z", "quantity": 30}
